@@ -1,0 +1,1 @@
+Audit logs are stored in audit.log and in the Logs table in DB.
